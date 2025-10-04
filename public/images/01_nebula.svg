@@ -1,0 +1,42 @@
+<svg width="800" height="1200" viewBox="0 0 800 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="nebula" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#f9f6ff" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#a45bff" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#341a73" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#09091f" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="dust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffecb3" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#ff6f91" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="12" result="coloredBlur" />
+      <feMerge>
+        <feMergeNode in="coloredBlur" />
+        <feMergeNode in="coloredBlur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="1200" fill="#050516" />
+  <circle cx="400" cy="460" r="360" fill="url(#nebula)" filter="url(#glow)" />
+  <ellipse cx="220" cy="780" rx="240" ry="140" fill="url(#dust)" opacity="0.6" />
+  <ellipse cx="560" cy="900" rx="220" ry="120" fill="#ff9f68" opacity="0.12" />
+  <g fill="#fff8f0" opacity="0.9">
+    <circle cx="140" cy="220" r="2" />
+    <circle cx="220" cy="180" r="1.6" />
+    <circle cx="320" cy="140" r="1.8" />
+    <circle cx="460" cy="220" r="2.2" />
+    <circle cx="620" cy="180" r="1.4" />
+    <circle cx="700" cy="260" r="2.1" />
+    <circle cx="120" cy="540" r="1.5" />
+    <circle cx="680" cy="520" r="1.7" />
+    <circle cx="420" cy="1040" r="1.9" />
+    <circle cx="260" cy="960" r="2.1" />
+    <circle cx="580" cy="1020" r="1.3" />
+    <circle cx="740" cy="880" r="1.5" />
+  </g>
+  <text x="50%" y="15%" text-anchor="middle" font-family="'Orbitron', sans-serif" font-size="56" letter-spacing="8" fill="#fff8f0">COSMIC VOYAGE</text>
+  <text x="50%" y="20%" text-anchor="middle" font-family="'Inter', sans-serif" font-size="24" fill="#d2c9ff" opacity="0.8">Chapter 1: Birth of a Nebula</text>
+</svg>

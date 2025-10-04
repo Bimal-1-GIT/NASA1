@@ -1,0 +1,49 @@
+<svg width="800" height="1200" viewBox="0 0 800 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="space" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#1a2a6c" />
+      <stop offset="60%" stop-color="#1a1f4b" />
+      <stop offset="100%" stop-color="#050608" />
+    </radialGradient>
+    <radialGradient id="planet" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffe4c4" />
+      <stop offset="55%" stop-color="#f8825d" />
+      <stop offset="100%" stop-color="#9d2a52" />
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f9f7ff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#f9f7ff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#f9f7ff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#space)" />
+  <g fill="#ffffff" opacity="0.5">
+    <circle cx="110" cy="160" r="2" />
+    <circle cx="220" cy="240" r="1.6" />
+    <circle cx="350" cy="110" r="1.8" />
+    <circle cx="520" cy="200" r="1.4" />
+    <circle cx="710" cy="150" r="2.2" />
+    <circle cx="640" cy="380" r="1.9" />
+    <circle cx="220" cy="420" r="1.7" />
+    <circle cx="140" cy="680" r="1.5" />
+    <circle cx="480" cy="980" r="1.9" />
+    <circle cx="660" cy="880" r="1.4" />
+  </g>
+  <g transform="translate(0,120)">
+    <ellipse cx="540" cy="460" rx="200" ry="80" fill="url(#ring)" opacity="0.8" transform="rotate(-18 540 460)" />
+    <ellipse cx="540" cy="480" rx="220" ry="90" fill="url(#ring)" opacity="0.35" transform="rotate(-18 540 480)" />
+    <circle cx="540" cy="500" r="170" fill="url(#planet)" />
+  </g>
+  <g stroke="#f1f5ff" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M140 940 C180 600, 300 460, 540 500" stroke-dasharray="12 10" />
+    <circle cx="140" cy="940" r="26" />
+  </g>
+  <g transform="translate(110,710)">
+    <path d="M0 0 L32 18 L0 36 Z" fill="#f8f9fb" opacity="0.75" />
+  </g>
+  <g transform="translate(80,880)">
+    <path d="M0 0 C30 -16, 60 -20, 96 -12" stroke="#f8f9fb" stroke-width="4" fill="none" opacity="0.5" />
+  </g>
+  <text x="50%" y="12%" text-anchor="middle" font-family="'Orbitron', sans-serif" font-size="50" letter-spacing="5" fill="#cbd4ff">GRAVITY SLINGSHOT</text>
+  <text x="50%" y="17%" text-anchor="middle" font-family="'Inter', sans-serif" font-size="24" fill="#a3b8ff">Chapter 3: Dancing with the Rings</text>
+</svg>

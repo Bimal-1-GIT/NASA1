@@ -1,0 +1,52 @@
+<svg width="800" height="1200" viewBox="0 0 800 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#0b1a4a" />
+      <stop offset="60%" stop-color="#1c2f6b" />
+      <stop offset="100%" stop-color="#031022" />
+    </linearGradient>
+    <linearGradient id="rocketBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#d4e4ff" />
+    </linearGradient>
+    <linearGradient id="flame" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066" />
+      <stop offset="40%" stop-color="#ff8a3d" />
+      <stop offset="100%" stop-color="#f72585" />
+    </linearGradient>
+    <radialGradient id="smoke" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#b7c7ff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#sky)" />
+  <g fill="#d7e3ff" opacity="0.45">
+    <circle cx="130" cy="210" r="2.5" />
+    <circle cx="320" cy="150" r="1.8" />
+    <circle cx="560" cy="190" r="2.1" />
+    <circle cx="710" cy="120" r="1.6" />
+    <circle cx="640" cy="320" r="1.9" />
+    <circle cx="440" cy="380" r="1.5" />
+    <circle cx="220" cy="340" r="1.7" />
+  </g>
+  <g transform="translate(0,120)">
+    <path d="M400 240 L440 520 C444 560 428 600 400 600 C372 600 356 560 360 520 L400 240" fill="#fbe7ff" opacity="0.25" />
+    <ellipse cx="400" cy="640" rx="160" ry="90" fill="url(#smoke)" />
+    <ellipse cx="400" cy="700" rx="200" ry="120" fill="url(#smoke)" opacity="0.7" />
+    <ellipse cx="400" cy="770" rx="240" ry="150" fill="url(#smoke)" opacity="0.55" />
+  </g>
+  <g transform="translate(0,60)">
+    <path d="M400 280 L430 460 C432 480 420 500 400 500 C380 500 368 480 370 460 L400 280" fill="url(#flame)" />
+  </g>
+  <g>
+    <path d="M400 240 L436 360 L364 360 Z" fill="#a7c1ff" />
+    <rect x="364" y="360" width="72" height="220" rx="32" fill="url(#rocketBody)" />
+    <ellipse cx="400" cy="360" rx="36" ry="18" fill="#ffffff" />
+    <rect x="364" y="390" width="72" height="40" fill="#1b3a57" opacity="0.7" />
+    <ellipse cx="400" cy="420" rx="28" ry="16" fill="#4fc1e9" opacity="0.8" />
+    <path d="M364 430 L324 510 L364 520 Z" fill="#8aa2ff" />
+    <path d="M436 430 L476 510 L436 520 Z" fill="#8aa2ff" />
+  </g>
+  <text x="50%" y="12%" text-anchor="middle" font-family="'Orbitron', sans-serif" font-size="52" letter-spacing="6" fill="#f1f5ff">CHAPTER 2</text>
+  <text x="50%" y="17%" text-anchor="middle" font-family="'Inter', sans-serif" font-size="26" fill="#9fb3ff">The Launch from Terra</text>
+</svg>
